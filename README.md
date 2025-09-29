@@ -3,7 +3,7 @@
 A Python-based **Face Recognition Attendance System** that marks student attendance automatically using a webcam and Firebase as a backend.  
 
 ## 🚀 Features  
-- Real-time face detection and recognition using [face_recognition](https://github.com/ageitgey/face_recognition).  
+- Real-time face detection and recognition using [face_recognition]
 - Student data stored in **Firebase Realtime Database**.  
 - Student images stored in **Firebase Storage**.  
 - Attendance automatically updated with **last attendance time** and **total count**.  
